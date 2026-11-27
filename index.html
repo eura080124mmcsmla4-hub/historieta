@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Sitio Histórico de Halloween</title>
+<link rel="stylesheet" href="CSS/estilos.css">
+</head>
+<body>
+
+<header>
+  <h1>🎃 Mi Sitio Histórico de Halloween 👻</h1>
+  <p>Historia + Terror + Diversión</p>
+  <nav>
+    <a href="#personaje">🧟 Personaje</a>
+    <a href="#lugar">🏰 Lugar</a>
+    <a href="#acontecimiento">📅 Acontecimiento</a>
+    <a href="#yo">🧙 Yo</a>
+    <a href="#contacto">📩 Contacto</a>
+  </nav>
+</header>
+
+<div class="contenedor">
+
+  <!-- 1. PERSONAJE -->
+  <div class="card" id="personaje">
+    <h2>1. Personaje Histórico 🧟</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Miguel_Hidalgo_y_Costilla.jpg/480px-Miguel_Hidalgo_y_Costilla.jpg" alt="Miguel Hidalgo" onclick="abrirFoto(this.src)">
+    <h3>Miguel Hidalgo y Costilla</h3>
+    <p><b>¿Quién fue?</b> Sacerdote y líder que inició la Independencia de México.</p>
+    <p><b>Dato curioso:</b> Le decían "El Padre de la Patria". Dio el Grito de Dolores el 16 de septiembre de 1810.</p>
+    <button onclick="meGusta(this)">🎃 Me gusta 👍 <span>0</span></button>
+  </div>
+
+  <!-- 2. LUGAR -->
+  <div class="card" id="lugar">
+    <h2>2. Lugar Histórico 🏰</h2>
+    <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=600" alt="Lugar histórico" onclick="abrirFoto(this.src)">
+    <h3>Alhóndiga de Granaditas - Guanajuato</h3>
+    <p><b>¿Por qué es importante?</b> Ahí fue una de las primeras batallas de la Independencia.</p>
+    <p>Se dice que "El Pípila" cargó una losa en la espalda para quemar la puerta y poder entrar. ¡Como una leyenda de terror y valentía!</p>
+    <button onclick="meGusta(this)">🎃 Me gusta 👍 <span>0</span></button>
+  </div>
+
+  <!-- 3. ACONTECIMIENTO -->
+  <div class="card" id="acontecimiento">
+    <h2>3. Acontecimiento Histórico 📅</h2>
+    <img src="https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?w=600" alt="Acontecimiento" onclick="abrirFoto(this.src)">
+    <h3>El Grito de Dolores - 16 de Septiembre de 1810</h3>
+    <p class="fecha">🗓️ Fecha: 16 / Septiembre / 1810</p>
+    <p>Hidalgo llamó al pueblo a levantarse contra el gobierno español. Con eso empezó la guerra por la Independencia de México.</p>
+    <p><b>¿Qué pasó después?</b> Empezó una lucha que duró 11 años hasta lograr la independencia en 1821.</p>
+    <button onclick="meGusta(this)">🎃 Me gusta 👍 <span>0</span></button>
+  </div>
+
+  <!-- 4. YO -->
+  <div class="card yo" id="yo">
+    <h2>4. Yo 🧙</h2>
+    <img src=https://img.magnific.com/foto-gratis/nino-disfrazado-halloween_53876-49177.jpg?semt=ais_hybrid&w=740&q=80 alt="Yo" onclick="abrirFoto(this.src)">
+    <h3>¡Hola! Soy [kevin]</h3>
+    <p>Soy estudiante y me gusta la historia y Halloween. Hice esta página para mi tarea de Historia.</p>
+    <p><b>Mi personaje favorito:</b> Miguel Hidalgo porque fue valiente.</p>
+    <p><b>Mi disfraz favorito:</b> 🧙 Mago / 🧛 Vampiro</p>
+  </div>
+
+</div>
+
+<!-- FOTO EN GRANDE -->
+<div id="visor" onclick="cerrarFoto()">
+  <span>✖ Cerrar</span>
+  <img id="fotoGrande" src="">
+</div>
+
+<!-- FOOTER / CONTACTO -->
+<footer id="contacto">
+  <h2>🎃 ¿Te gustó mi página? ¡Contáctame! 👻</h2>
+  <p>Si tienes dudas de mi tarea, escríbeme aquí:</p>
+  <!-- 👇 CAMBIA AQUÍ TU NÚMERO Y TU CORREO -->
+  <a class="btn-wats" href="https://wa.me/525512345678?text=Hola%20vi%20tu%20pagina%20de%20Halloween%20y%20me%20gusto" target="_blank">💬 WhatsApp</a>
+  <a class="btn-correo" href="mailto:tucorreo@gmail.com?subject=Vi tu pagina de Halloween&body=Hola, me gusto tu pagina">📩 Correo</a>
+  <p style="margin-top:15px">Hecho con 💜🎃 por [TU NOMBRE] • Halloween Histórico 2026</p>
+</footer>
+
+<script src="Js/script.js"></script>
+</body>
+</html>
